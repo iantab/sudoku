@@ -1,0 +1,139 @@
+/* Root backgrounds */
+.root {
+    -fx-background-color: #f5f5f5;
+}
+
+.menu-root {
+    -fx-background-color: #f5f5f5;
+}
+
+/* Menu screen */
+.menu-title {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.menu-subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #7f8c8d;
+    -fx-padding: 0 0 10 0;
+}
+
+.menu-btn {
+    -fx-min-width: 200px;
+    -fx-min-height: 45px;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.menu-btn:hover {
+    -fx-background-color: #2980b9;
+}
+
+.menu-btn:pressed {
+    -fx-background-color: #2471a3;
+}
+
+/* Toolbar */
+.toolbar-btn {
+    -fx-font-size: 13px;
+    -fx-background-color: #ecf0f1;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.toolbar-btn:hover {
+    -fx-background-color: #d5dbdb;
+}
+
+.diff-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Grid */
+.grid {
+    -fx-padding: 8;
+    -fx-background-color: #2c3e50;
+    -fx-hgap: 1;
+    -fx-vgap: 1;
+}
+
+/* Cells */
+.cell {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+}
+
+.cell .label {
+    -fx-font-size: 20px;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: #2980b9;
+    -fx-alignment: center;
+}
+
+.cell-fixed .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.cell-fixed {
+    -fx-background-color: #ecf0f1;
+}
+
+.cell-selected {
+    -fx-background-color: #d4e6f1;
+}
+
+.cell-conflict .label {
+    -fx-text-fill: #e74c3c;
+}
+
+
+/* Digit buttons */
+.digit-btn {
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.digit-btn:hover {
+    -fx-background-color: #2980b9;
+}
+
+.digit-btn:pressed {
+    -fx-background-color: #2471a3;
+}
+
+.erase-btn {
+    -fx-min-width: 52px;
+    -fx-min-height: 40px;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.erase-btn:hover {
+    -fx-background-color: #c0392b;
+}
+
+.erase-btn:pressed {
+    -fx-background-color: #a93226;
+}
